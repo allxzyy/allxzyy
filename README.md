@@ -82,4 +82,4 @@ I'm someone who enjoys learning new things, playing music, and chasing my dreams
 
 *Thank you for visiting my profile!* 🌸
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E7,50:FFACC7,100:FF8FAB&height=115&section=footer&text=Made%20with%20%E2%99%A1%20by%20Aziz%20%F0%9F%8E%80&fontSize=18&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Pink Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E7,50:FFACC7,100:FF8FAB&height=115&section=footer&text=Made%20with%20%E2%99%A1%20By%20ALLXZYY%20%F0%9F%8E%80&fontSize=18&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Pink Footer"/>
