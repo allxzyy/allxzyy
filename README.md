@@ -25,7 +25,7 @@ I'm someone who enjoys learning new things, playing music, and chasing my dreams
 | :--- | :--- |
 | 👤 **Full Name** | Mohammad Mis'al Maulana |
 | 🎀 **Nickname** | ALLXZYY / ALL |
-| 🎸 **Hobby** | Playing guitar |
+| 🎸 **Hobby** | Playing Music |
 | 🌷 **Personality** | Simple & Friendly |
 | 📚 **Interest** | Learning New Things |
 | ✨ **Motto** | *Keep strong and, Keep the spirit!* |
@@ -38,7 +38,7 @@ I'm someone who enjoys learning new things, playing music, and chasing my dreams
 
 **Music Lover!** 🎸✨
 
-<img src="https://img.shields.io/badge/Volleyball-My_Favorite_Hobby-FF8FAB?style=for-the-badge&labelColor=FFE5EC" alt="Volleyball Badge"/>
+<img src="https://img.shields.io/badge/playing Music-My_Favorite_Hobby-FF8FAB?style=for-the-badge&labelColor=FFE5EC" alt="Volleyball Badge"/>
 
 *I love music because it teaches how to entertain others, sharpens skills, and helps calm the mind.*
 
