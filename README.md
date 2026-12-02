@@ -63,7 +63,7 @@ I'm someone who enjoys learning new things, playing music, and chasing my dreams
 <div align="center">
 
 <a href="https://www.instagram.com/_allxzyy_?fqnt=MWlnYnVtNW45dXBtMQ==">
-  <img src="https://img.shields.io/badge/Instagram-@mikro__01gm-E75480?style=for-the-badge&logo=instagram&logoColor=E75480&labelColor=FFE5EC" alt="Instagram"/>
+  <img src="https://www.instagram.com/_allxzyy_?dmpr=MWlnYnVtNW45dXBtMQ==badge&logo=instagram&logoColor=E75480&labelColor=FFE5EC" alt="Instagram"/>
 </a>
 
 </div>
